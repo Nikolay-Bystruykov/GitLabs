@@ -1,3 +1,4 @@
+// Общая версия проекта
 using System;
 
 Console.WriteLine("Лабораторные работы по Git");
